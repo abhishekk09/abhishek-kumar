@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Abhishek Kumar: Portfolio
 
-## Getting Started
+Personal portfolio for Abhishek Kumar, Tech Lead / Engineering Manager (React Native, React, Next.js, Node.js).
+Live at **https://abhishekk.vercel.app**.
 
-First, run the development server:
+Built with Next.js 15 (App Router), Tailwind CSS and Motion, deployed on Vercel.
+
+## Updating content
+
+All text on the site lives in one file: `app/_data/resume.ts` (profile, stats, experience, impact stories, skills, education).
+
+When the resume changes:
+
+1. Edit `app/_data/resume.ts`.
+2. Replace `public/Abhishek_Resume.pdf` with the new PDF (keep the file name so existing links keep working).
+3. Set `openToRoles` in `app/_data/resume.ts` to `false` to hide the "Open to roles" badge.
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## What's included
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Single-page portfolio: hero with key stats, about, impact stories, experience timeline, skills, education and contact
+- SEO: metadata, Open Graph / Twitter cards, generated social share image (`app/opengraph-image.tsx`), JSON-LD `Person` schema, `sitemap.xml` and `robots.txt`
+- Responsive, keyboard accessible, and respects reduced-motion settings
