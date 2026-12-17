@@ -7,7 +7,7 @@ export default function Experience() {
     <section id="experience" className="section">
       <SectionHeading
         eyebrow="Experience"
-        title="From developer to engineering manager"
+        title="10 years, from developer to engineering manager"
         intro="A steady path through product companies and startups, each step adding more ownership: of features, then architecture, then teams."
       />
 

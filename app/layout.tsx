@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 const title = `${profile.name} | Tech Lead & Engineering Manager (React Native, React, Node.js)`;
 const description =
-  "Abhishek Kumar is a Bangalore-based Tech Lead and Engineering Manager with 9+ years building consumer mobile and web products at MPL, Wakefit and HAANAA. React Native, React, Next.js, TypeScript, Node.js and AWS.";
+  "Abhishek Kumar is a Bangalore-based Tech Lead and Engineering Manager with 10+ years building consumer mobile and web products at MPL, Wakefit and HAANAA. React Native, React, Next.js, TypeScript, Node.js and AWS.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

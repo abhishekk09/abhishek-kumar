@@ -15,7 +15,7 @@ export const profile = {
   headline:
     "I build consumer mobile & web products from zero to scale, and lead the teams that ship them.",
   summary:
-    "Tech Lead and Engineering Manager with 9+ years building consumer mobile and web products. I've built three apps from scratch and led teams of 4 to 10 engineers across gaming (MPL), e-commerce (Wakefit) and opinion trading (HAANAA). Hands-on in React Native, React, Next.js, TypeScript and Node.js on AWS, with ownership of architecture, delivery, code quality, hiring and appraisals.",
+    "Tech Lead and Engineering Manager with 10+ years building consumer mobile and web products. I've built three apps from scratch and led teams of 4 to 10 engineers across gaming (MPL), e-commerce (Wakefit) and opinion trading (HAANAA). Hands-on in React Native, React, Next.js, TypeScript and Node.js on AWS, with ownership of architecture, delivery, code quality, hiring and appraisals.",
   email: "abhishek0909kumar@gmail.com",
   phone: "+91 98886 30787",
   phoneHref: "tel:+919888630787",
@@ -27,7 +27,7 @@ export const profile = {
 };
 
 export const stats = [
-  { value: "9+", label: "Years building consumer products" },
+  { value: "10+", label: "Years building consumer products" },
   { value: "3", label: "Apps built from scratch" },
   { value: "10", label: "Engineers led at peak" },
   { value: "30%", label: "Team productivity uplift at Wakefit" },
