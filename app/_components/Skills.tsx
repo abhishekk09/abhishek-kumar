@@ -13,7 +13,7 @@ export default function Skills() {
           intro="Deepest in React Native and the React ecosystem, comfortable across the backend and cloud, and accountable for the team around the code."
         />
 
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {skills.map((g, i) => (
             <Reveal key={g.group} delay={i * 0.06} className="card p-7">
               <h3 className="text-sm font-medium uppercase tracking-wider text-slate-500">{g.group}</h3>
