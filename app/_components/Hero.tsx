@@ -1,11 +1,10 @@
 import Image from "next/image";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { FiArrowRight, FiDownload, FiMapPin } from "react-icons/fi";
-import { experience, profile, stats } from "../_data/resume";
+import { profile, stats } from "../_data/resume";
 import Reveal from "./Reveal";
 
 export default function Hero() {
-  const current = experience[0];
   return (
     <section id="top" className="relative overflow-hidden">
       {/* backdrop */}
@@ -85,9 +84,7 @@ export default function Hero() {
               </div>
               <div className="flex items-center gap-2">
                 <dt className="text-slate-500">Currently</dt>
-                <dd className="text-slate-300">
-                  {current.title} at <span className="text-white">{current.company}</span>
-                </dd>
+                <dd className="text-slate-300">{profile.currently.title}</dd>
               </div>
             </dl>
           </Reveal>
@@ -110,8 +107,8 @@ export default function Hero() {
                 className="h-auto w-full object-cover"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink-950/95 via-ink-950/60 to-transparent p-5 pt-16">
-                <p className="text-sm font-medium text-white">Building at {current.company}</p>
-                <p className="text-xs text-slate-400">{current.companyNote}</p>
+                <p className="text-sm font-medium text-white">{profile.currently.title}</p>
+                <p className="text-xs text-slate-400">{profile.currently.note}</p>
               </div>
             </div>
           </div>

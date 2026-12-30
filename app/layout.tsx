@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { SITE_URL, profile, experience, skills, education } from "./_data/resume";
+import { SITE_URL, profile, skills, education } from "./_data/resume";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const title = `${profile.name} | Tech Lead & Engineering Manager (React Native, React, Node.js)`;
+const title = `${profile.name} | Engineering Manager & Tech Lead (React Native, React, Node.js)`;
 const description =
-  "Abhishek Kumar is a Bangalore-based Tech Lead and Engineering Manager with 10+ years building consumer mobile and web products at MPL, Wakefit, HAANAA and JUMBO. React Native, React, Next.js, TypeScript, Node.js and AWS.";
+  "Abhishek Kumar is a Bangalore-based Engineering Manager and Tech Lead with 10+ years of full-stack experience building mobile and web products at MPL, Wakefit, HAANAA and JUMBO. React Native, React.js, Node.js and AWS; now building AI-powered tools.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -36,7 +36,8 @@ export const metadata: Metadata = {
     "React developer Bangalore",
     "Next.js",
     "Node.js",
-    "TypeScript",
+    "AWS",
+    "AI tools",
     "Frontend Lead",
     "Mobile engineering manager",
     "MPL",
@@ -78,7 +79,6 @@ const personJsonLd = {
   url: SITE_URL,
   image: `${SITE_URL}${profile.headshot}`,
   jobTitle: profile.role,
-  worksFor: { "@type": "Organization", name: experience[0].company },
   address: {
     "@type": "PostalAddress",
     addressLocality: "Bangalore",
