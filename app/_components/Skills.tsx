@@ -10,12 +10,19 @@ export default function Skills() {
         <SectionHeading
           eyebrow="Toolkit"
           title="Skills & technologies"
-          intro="Deepest in React Native and the React ecosystem, comfortable across the backend and cloud, and accountable for the team around the code."
+          intro="Deepest in React Native and the React ecosystem, comfortable across the backend and AWS, and now building with AI tools every day."
         />
 
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {skills.map((g, i) => (
-            <Reveal key={g.group} delay={i * 0.06} className="card p-7">
+            <Reveal
+              key={g.group}
+              delay={i * 0.06}
+              // let a lone last card fill its row
+              className={`card p-7 ${i === skills.length - 1 && skills.length % 2 === 1 ? "md:col-span-2" : ""} ${
+                i === skills.length - 1 && skills.length % 3 === 1 ? "lg:col-span-3" : i === skills.length - 1 ? "lg:col-span-1" : ""
+              }`}
+            >
               <h3 className="text-sm font-medium uppercase tracking-wider text-slate-500">{g.group}</h3>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {g.items.map((s) => (

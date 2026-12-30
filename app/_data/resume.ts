@@ -6,16 +6,21 @@ export const SITE_URL = "https://abhishekk.vercel.app";
 export const profile = {
   name: "Abhishek Kumar",
   firstName: "Abhishek",
-  role: "Tech Lead / Engineering Manager",
-  stack: "React Native · React · Next.js · Node.js",
+  role: "Engineering Manager / Tech Lead",
+  stack: "React Native · React.js · Node.js · AWS",
   location: "Bangalore, India",
   // Set to false to hide the "open to roles" badge in the hero.
   openToRoles: true,
-  openToRolesText: "Open to Tech Lead & Engineering Manager roles",
+  openToRolesText: "Open to EM & Tech Lead roles · Immediate joiner",
   headline:
     "I build consumer mobile & web products from zero to scale, and lead the teams that ship them.",
   summary:
-    "Engineering Manager and Tech Lead with 10+ years building, debugging and shipping production web and mobile applications. I've built three apps from scratch and led teams of 4 to 10 engineers across gaming (MPL), e-commerce (Wakefit), opinion trading (HAANAA) and now JUMBO. Hands-on across React Native, React, Next.js, Node.js, Python, SQL and AWS, with ownership of architecture, code quality, release workflows, delivery, hiring and mentoring.",
+    "Engineering Manager and Technical Lead with 10+ years of full-stack experience building production mobile and web applications, from React Native and React.js interfaces to Node.js APIs and AWS infrastructure, across gaming, fintech and e-commerce. I've managed and mentored teams of up to 10 engineers and built an opinion-trading platform from the ground up. Right now I'm building AI-powered tools with Claude, ChatGPT and Codex.",
+  // What the hero shows under "Currently" and on the photo caption.
+  currently: {
+    title: "Building AI-powered tools",
+    note: "Independent projects · Claude, ChatGPT, Codex",
+  },
   email: "abhishek0909kumar@gmail.com",
   phone: "+91 98886 30787",
   phoneHref: "tel:+919888630787",
@@ -27,26 +32,26 @@ export const profile = {
 };
 
 export const stats = [
-  { value: "10+", label: "Years building consumer products" },
-  { value: "3", label: "Apps built from scratch" },
-  { value: "10", label: "Engineers led at peak" },
-  { value: "30%", label: "Team productivity uplift at Wakefit" },
+  { value: "10+", label: "Years of full-stack experience" },
+  { value: "10", label: "Engineers managed at peak" },
+  { value: "0 → 1", label: "Opinion-trading platform built from the ground up" },
+  { value: "3", label: "Industries: gaming, fintech, e-commerce" },
 ];
 
 export const pillars = [
   {
     title: "Mobile & web architecture",
-    body: "Modular React Native and React/Next.js platforms on AWS, designed to scale with the product and the team.",
+    body: "Scalable React Native and React.js applications with Node.js APIs on AWS, designed to grow with the product and the team.",
     icon: "layers",
   },
   {
     title: "Engineering leadership",
-    body: "Hiring, mentoring, code reviews, growth paths and appraisals for teams of 4 to 10 engineers.",
+    body: "Mentoring, code reviews and technical direction for teams of up to 10 engineers, while staying hands-on with implementation.",
     icon: "users",
   },
   {
     title: "Predictable delivery",
-    body: "Agile sprint planning, backlog grooming and close work with product, design and QA to ship on time.",
+    body: "Agile sprint planning, backlog grooming and close work with product, design and QA to turn requirements into shipped features.",
     icon: "rocket",
   },
   {
@@ -70,20 +75,34 @@ export type Role = {
 
 export const experience: Role[] = [
   {
+    company: "Independent Projects",
+    companyNote: "AI tools",
+    title: "Software Engineer",
+    location: "Bangalore",
+    period: "Aug 2026 – Present",
+    current: true,
+    domain: "AI tooling",
+    highlights: [
+      "Built a multi-agent AI pipeline for YouTube video production, with separate agents for fact-checking, scripting, video, audio, editing and final review.",
+      "Built a personal productivity app for tracking daily habits and routines.",
+      "Use Claude, ChatGPT and Codex in day-to-day development.",
+    ],
+    tech: ["Claude", "ChatGPT", "Codex", "Multi-agent AI"],
+  },
+  {
     company: "JUMBO",
     companyNote: "Zumbo Innovations Pvt. Ltd.",
-    title: "EM / Technical Lead",
+    title: "Engineering Manager / Technical Lead",
     location: "Bangalore",
-    period: "Feb 2026 – Present",
-    current: true,
+    period: "Feb 2026 – Aug 2026",
     domain: "Mobile app",
     highlights: [
-      "Lead technical development of a production application while staying hands-on in architecture, implementation, debugging, code reviews and engineering decisions.",
-      "Designed and implemented a scalable mobile application architecture in React Native and JavaScript, backed by AWS.",
-      "Established a structured Git branching and release workflow, improving code organization and reducing production integration bottlenecks.",
-      "Investigate production issues and failures with Firebase Crashlytics and Sentry, finding root causes and coordinating fixes.",
-      "Implemented Singular for marketing attribution and app analytics.",
-      "Review code for correctness, maintainability, performance, edge cases and production readiness; mentor engineers on debugging and code quality.",
+      "Led a team of 8–9 and the technical development of a production application, owning architecture, code reviews and engineering decisions while staying hands-on with implementation.",
+      "Designed and implemented a scalable mobile architecture using React Native and JavaScript on AWS infrastructure.",
+      "Established a structured Git branching and release workflow that reduced production integration bottlenecks.",
+      "Traced production failures to root cause using Firebase Crashlytics and Sentry, and coordinated the fixes.",
+      "Integrated Singular for marketing attribution and application analytics.",
+      "Mentored engineers on debugging, code quality and development practices; turned product, design and QA requirements into technical implementations.",
     ],
     tech: ["React Native", "JavaScript", "AWS", "Crashlytics", "Sentry", "Singular", "Git"],
   },
@@ -95,11 +114,12 @@ export const experience: Role[] = [
     period: "Apr 2025 – Nov 2025",
     domain: "Opinion trading",
     highlights: [
-      "Led development of an opinion-trading platform from the ground up with a team of 4+ engineers, from architecture to production delivery.",
-      "Designed and built the React Native mobile app on AWS (EC2, S3, Lambda, RDS, CloudFront), with APIs and backend functionality in Node.js.",
-      "Implemented feature flags and dynamic configuration with Firebase Remote Config, shipping changes without app store releases.",
-      "Set up monitoring and crash reporting with Firebase Crashlytics and Sentry; diagnosed defects, crashes and performance issues across frontend and backend.",
-      "Ran sprint planning and delivery in JIRA and reviewed code for correctness, maintainability and production reliability.",
+      "Led a team of 4–5 building an opinion-trading platform from the ground up, from architecture through production delivery.",
+      "Developed and integrated backend APIs in Node.js with database technologies, using AWS EC2, S3, Lambda, RDS and CloudFront.",
+      "Designed and developed mobile application functionality in React Native.",
+      "Introduced feature flags and dynamic configuration with Firebase Remote Config, allowing changes without an app-store release.",
+      "Set up monitoring and crash reporting with Firebase Crashlytics and Sentry; diagnosed crashes, performance and integration issues across frontend and backend.",
+      "Ran code reviews, sprint execution and delivery tracking in JIRA.",
     ],
     tech: ["React Native", "Node.js", "AWS", "Firebase Remote Config", "Crashlytics", "Sentry"],
   },
@@ -110,11 +130,11 @@ export const experience: Role[] = [
     period: "May 2024 – Apr 2025",
     domain: "E-commerce",
     highlights: [
-      "Led a team of 8+ engineers on a large-scale, customer-facing e-commerce platform built with React.js, Node.js and AWS.",
-      "Drove adoption of agile practices, raising team productivity by 30% and cutting time to market by 20%.",
-      "Designed and implemented scalable frontend and backend components, and took part in architecture and technical design decisions.",
-      "Debugged production issues across application layers to find root causes and ship reliable fixes.",
-      "Owned planning, sprint execution and backlog grooming in JIRA; ran code reviews focused on quality, performance and reliability.",
+      "Led a team of 4, improving team productivity through structured sprint planning, execution and backlog grooming in JIRA.",
+      "Built scalable frontend and backend components for a large-scale, customer-facing e-commerce platform using React.js, Node.js and AWS.",
+      "Contributed to architecture and technical design discussions for scalable web applications.",
+      "Debugged production issues across application layers, identifying root causes and implementing reliable fixes.",
+      "Reviewed code for quality, performance and reliability; delivered features with product, design, QA and backend teams.",
     ],
     tech: ["React.js", "Node.js", "JavaScript", "AWS", "JIRA"],
   },
@@ -125,13 +145,12 @@ export const experience: Role[] = [
     period: "Nov 2023 – Apr 2024",
     domain: "Multiple clients",
     highlights: [
-      "Fantasy gaming app for a startup (React Native, JavaScript, Redux).",
-      "Real-estate app for buying and selling residential properties (React Native).",
-      "Skills platform for a Canadian NGO (React, React Native, Redux).",
-      "Indian stock-market web application (React, Tailwind CSS).",
-      "Covered API integration, debugging, UI and production issue resolution, adapting to each client's codebase and architecture.",
+      "Fantasy gaming app (React Native, Redux).",
+      "Residential property buying and selling app (React Native).",
+      "Indian stock-market web application (React.js, Tailwind CSS).",
+      "Canadian NGO / skills platform (React.js, React Native, Redux).",
     ],
-    tech: ["React Native", "React", "Redux", "Tailwind CSS"],
+    tech: ["React Native", "React.js", "Redux", "Tailwind CSS"],
   },
   {
     company: "MPL",
@@ -141,11 +160,10 @@ export const experience: Role[] = [
     period: "Nov 2020 – Oct 2023",
     domain: "Gaming",
     highlights: [
-      "Managed and mentored a team of 5–10 engineers, owning growth paths and appraisals, while contributing to architecture and implementation.",
-      "Built critical platform functionality in React Native: payments, authentication, home, profile, leaderboard and offers.",
-      "Investigated and resolved bugs, crashes, performance issues and production defects.",
-      "Integrated Google Analytics and Firebase for user tracking, push notifications and crash reporting.",
-      "Ran code reviews and branching and release workflows on GitHub and Bitbucket.",
+      "Managed and mentored a team of up to 10 engineers while contributing to technical architecture and implementation.",
+      "Worked on critical platform functionality in React Native, including payments, authentication, home page, profile, leaderboard and offers.",
+      "Integrated Google Analytics and Firebase for user activity tracking, push notifications and crash reporting.",
+      "Resolved crashes, performance issues and production defects; conducted code reviews and guided engineers technically.",
     ],
     tech: ["React Native", "JavaScript", "Firebase", "Google Analytics", "Payments"],
   },
@@ -157,22 +175,21 @@ export const experience: Role[] = [
     period: "Aug 2018 – Nov 2020",
     domain: "Gaming",
     highlights: [
-      "Built production features for the MPL app in React Native, integrating third-party APIs, SDKs and plugins.",
-      "Delivered localization, push notifications and auction features.",
-      "Found and fixed performance bottlenecks, improving app responsiveness and reliability.",
+      "Developed production features for the MPL application in React Native, including auctions, localization and push notifications.",
+      "Investigated performance bottlenecks and improved application responsiveness and reliability.",
+      "Integrated third-party APIs, SDKs and plugins into mobile applications.",
     ],
     tech: ["React Native", "JavaScript", "Localization", "Push notifications"],
   },
   {
     company: "Igniva Infotech",
-    title: "Front End Software Developer",
+    title: "Front-End Software Developer",
     location: "Chandigarh",
     period: "May 2017 – Jul 2018",
     domain: "Services",
     highlights: [
-      "Built reusable components for React Native apps.",
-      "Developed backend services with Node.js, REST APIs and MongoDB.",
-      "Worked on frontend architecture, API integration, debugging and app performance.",
+      "Developed and integrated backend services using Node.js, REST APIs and MongoDB.",
+      "Built reusable React Native components for mobile applications.",
     ],
     tech: ["React Native", "Node.js", "MongoDB"],
   },
@@ -183,8 +200,7 @@ export const experience: Role[] = [
     period: "Jun 2016 – May 2017",
     domain: "Maritime",
     highlights: [
-      "Built and maintained mobile apps for the maritime industry: fleet management and vessel auditing.",
-      "Implemented features, fixed defects and supported ongoing product maintenance.",
+      "Developed and maintained fleet-management and vessel-auditing mobile applications for the maritime industry.",
     ],
     tech: ["Mobile"],
   },
@@ -194,28 +210,28 @@ export const caseStudies = [
   {
     company: "HAANAA",
     tag: "Opinion trading · 0 → 1",
-    title: "Built a trading platform's mobile apps from scratch",
+    title: "Built an opinion-trading platform from the ground up",
     problem:
-      "A new opinion trading product needed mobile apps that could change fast without waiting on app store reviews.",
+      "A new opinion-trading product needed a mobile app and backend built from scratch, able to change fast without waiting on app-store releases.",
     outcome: [
-      "Modular React Native architecture on AWS",
-      "Feature flags & remote config: ship without resubmitting",
-      "Crashlytics + Sentry observability from day one",
+      "React Native app with Node.js APIs on AWS",
+      "Feature flags & remote config: ship without an app-store release",
+      "Crashlytics + Sentry monitoring from day one",
     ],
-    team: "Led 4+ engineers",
+    team: "Led 4–5 engineers",
   },
   {
-    company: "Wakefit",
-    tag: "E-commerce · Scale",
-    title: "Made a customer-facing e-commerce team faster",
+    company: "JUMBO",
+    tag: "Mobile · Team lead",
+    title: "Set up the architecture and release flow for a production app",
     problem:
-      "An 8+ engineer team running the customer-facing storefront needed faster, more predictable delivery.",
+      "A production mobile app needed a scalable architecture, a clean way to ship, and fast answers when things broke.",
     outcome: [
-      "+30% team productivity",
-      "−20% time to market",
-      "Scalable React.js + Node.js + AWS architecture",
+      "Scalable React Native architecture on AWS",
+      "Git branching & release workflow that cut integration bottlenecks",
+      "Root-cause analysis with Crashlytics & Sentry; Singular attribution",
     ],
-    team: "Led 8+ engineers",
+    team: "Led 8–9 engineers",
   },
   {
     company: "MPL",
@@ -228,58 +244,51 @@ export const caseStudies = [
       "Analytics, push notifications & crash reporting",
       "5 years from SDE-II to Engineering Manager",
     ],
-    team: "Managed 5–10 engineers",
+    team: "Managed up to 10 engineers",
   },
 ];
 
 export const skills = [
   {
     group: "Languages",
-    items: ["JavaScript", "TypeScript", "Python", "SQL", "Java", "HTML", "CSS"],
+    items: ["JavaScript", "HTML", "CSS", "SQL", "Python (working knowledge)"],
   },
   {
-    group: "Frontend & Mobile",
-    items: [
-      "React Native", "React.js", "Next.js", "Redux", "Redux Toolkit", "RTK Query",
-      "Zustand", "Reanimated", "Fabric", "JSI", "Tailwind CSS",
-    ],
+    group: "Mobile & Frontend",
+    items: ["React Native", "React.js", "Next.js", "Redux", "Tailwind CSS"],
   },
   {
-    group: "Backend & Data",
-    items: [
-      "Node.js", "Express.js", "REST APIs", "MongoDB", "PostgreSQL", "DynamoDB",
-      "Redis", "Kafka", "Flink",
-    ],
+    group: "Backend & Databases",
+    items: ["Node.js", "Express.js", "REST APIs", "MongoDB", "SQL"],
   },
   {
-    group: "Cloud & DevOps",
-    items: [
-      "AWS EC2", "S3", "Lambda", "RDS", "CloudFront", "Docker", "Kubernetes",
-      "CI/CD", "Git", "GitHub", "Bitbucket",
-    ],
+    group: "Cloud",
+    items: ["AWS EC2", "S3", "Lambda", "RDS", "CloudFront"],
+  },
+  {
+    group: "AI Tools",
+    items: ["Claude", "ChatGPT", "Codex"],
   },
   {
     group: "Monitoring & Analytics",
     items: [
-      "Firebase Crashlytics", "Sentry", "Firebase Remote Config", "Firebase Analytics",
-      "Google Analytics", "Singular",
+      "Firebase Crashlytics", "Firebase Remote Config", "Sentry", "Google Analytics", "Singular",
     ],
   },
   {
-    group: "Leadership & Practice",
+    group: "Tools & Practices",
     items: [
-      "Team building", "Hiring", "Mentoring", "Code reviews", "Root-cause analysis",
-      "System design", "Release workflows", "Sprint planning (Agile, JIRA)",
-      "Technical documentation", "Appraisals",
+      "Git", "GitHub", "Bitbucket", "JIRA", "Agile", "System Design", "Code Review",
+      "Performance Optimization", "Feature Flags", "Root-Cause Analysis", "Technical Mentoring",
     ],
   },
 ];
 
-export const domains = ["Gaming", "E-commerce", "Opinion trading", "FinTech", "Real estate", "EdTech / NGO", "Maritime"];
+export const domains = ["Gaming", "FinTech", "E-commerce", "Opinion trading", "AI tools", "Real estate", "EdTech / NGO", "Maritime"];
 
 export const education = {
-  degree: "B.E., Computer Science & Programming",
-  school: "Chitkara University",
+  degree: "Bachelor of Engineering, Computer Science & Programming",
+  school: "Chitkara University of Engineering & Technology",
   location: "Baddi, Himachal Pradesh",
   period: "2012 – 2016",
 };
